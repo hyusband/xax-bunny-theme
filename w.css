@@ -1,0 +1,44 @@
+/**
+ * @name AMOLED Rem theme
+ * @author wiwiichan (Ported by hyusband)
+ * @description AMOLED Rem theme ported from Vendetta to Vencord
+ * @version 1.0.0
+ */
+
+body {
+    background: url("https://raw.githubusercontent.com/wiwiichan/AMOLED-anime-theme/refs/heads/main/rem.jpg") center/cover no-repeat !important;
+}
+
+:root {
+    --background-primary: #000000 !important;
+    --background-secondary: #000000 !important;
+    --background-secondary-alt: #000000 !important;
+    --background-tertiary: #000000 !important;
+    --background-floating: #0a0a0a !important;
+
+    --background-modifier-hover: rgba(255, 255, 255, 0.05) !important;
+    --background-modifier-active: rgba(255, 255, 255, 0.1) !important;
+    --background-modifier-selected: #121212 !important;
+
+    --header-primary: #FFFFFF !important;
+    --text-normal: #FFFFFF !important;
+    --text-muted: #7f7f7f !important;
+
+    --scrollbar-thin-thumb: #FFFFFF !important;
+    --scrollbar-auto-thumb: #FFFFFF !important;
+    --scrollbar-auto-track: #000000 !important;
+
+    --bg-overlay-chat: rgba(0, 0, 0, 0.75) !important;
+}
+
+.container_ee69e0,
+.chat_a7d74e,
+.container_adcaac,
+.members_cbd271,
+.container_c2739c {
+    background: transparent !important;
+}
+
+#app-mount {
+    background: rgba(0, 0, 0, 0.6) !important;
+}
